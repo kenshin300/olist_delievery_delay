@@ -1,0 +1,55 @@
+{
+  "train_orders": 75429,
+  "train_late_orders": 5368,
+  "excluded_unavailable_train_labels": 2438,
+  "test_start_inclusive": "2018-06-01",
+  "test_end_exclusive": "2018-08-01",
+  "test_orders": 12252,
+  "test_late_orders": 279,
+  "constant_baseline_average_precision": 0.02277179236043095,
+  "review_budget_fraction": 0.1,
+  "models": {
+    "logistic_regression": {
+      "average_precision": 0.07044537936981864,
+      "reviewed_orders": 1225,
+      "caught_late_orders": 81,
+      "precision_at_10pct": 0.06612244897959184,
+      "recall_at_10pct": 0.2903225806451613,
+      "routes": {
+        "within_state": {
+          "orders": 4666,
+          "late_orders": 112,
+          "caught_late_orders": 4,
+          "recall": 0.03571428571428571
+        },
+        "interstate": {
+          "orders": 7586,
+          "late_orders": 167,
+          "caught_late_orders": 77,
+          "recall": 0.46107784431137727
+        }
+      }
+    },
+    "catboost": {
+      "average_precision": 0.0635724829871194,
+      "reviewed_orders": 1225,
+      "caught_late_orders": 89,
+      "precision_at_10pct": 0.07265306122448979,
+      "recall_at_10pct": 0.31899641577060933,
+      "routes": {
+        "within_state": {
+          "orders": 4666,
+          "late_orders": 112,
+          "caught_late_orders": 18,
+          "recall": 0.16071428571428573
+        },
+        "interstate": {
+          "orders": 7586,
+          "late_orders": 167,
+          "caught_late_orders": 71,
+          "recall": 0.4251497005988024
+        }
+      }
+    }
+  }
+}
